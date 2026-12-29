@@ -14,7 +14,7 @@ Inspired by a colouring book, visitors interact with illustrated objects to reve
 The experience has three illustrated scenes: Morning, Daytime, and Night.
 
 ### Morning
-<img width="935" height="471" alt="image" src="https://github.com/user-attachments/assets/ed1fa25f-b39e-441a-b173-d2636966c3a5" />
+<img width="513" height="293" alt="image" src="https://github.com/user-attachments/assets/cacf39b5-d0b6-4bdf-a119-339fdf417e78" />
 
 ### Daytime
 <img width="514" height="359" alt="image" src="https://github.com/user-attachments/assets/5a29da7c-03f7-48dd-91e8-ba8b67f33519" />
