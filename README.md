@@ -59,4 +59,4 @@ Live and actively improving (with ongoing enhancements to mobile responsiveness,
 
 This repository documents the concept, design process, and functionality of my interactive portfolio.
 
-© 2026 Vivian Tran
+@ 2026 Vivian Tran
